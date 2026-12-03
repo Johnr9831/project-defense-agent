@@ -1,0 +1,452 @@
+[
+  {
+    "case_id": "REV01",
+    "variant": "zero-shot",
+    "run": 1,
+    "expected": "review",
+    "predicted": "review",
+    "correct": 1,
+    "latency_s": 0.185,
+    "error": ""
+  },
+  {
+    "case_id": "REV02",
+    "variant": "zero-shot",
+    "run": 1,
+    "expected": "review",
+    "predicted": "review",
+    "correct": 1,
+    "latency_s": 0.177,
+    "error": ""
+  },
+  {
+    "case_id": "REV03",
+    "variant": "zero-shot",
+    "run": 1,
+    "expected": "review",
+    "predicted": "review",
+    "correct": 1,
+    "latency_s": 0.175,
+    "error": ""
+  },
+  {
+    "case_id": "REV04",
+    "variant": "zero-shot",
+    "run": 1,
+    "expected": "review",
+    "predicted": "review",
+    "correct": 1,
+    "latency_s": 0.203,
+    "error": ""
+  },
+  {
+    "case_id": "REV05",
+    "variant": "zero-shot",
+    "run": 1,
+    "expected": "review",
+    "predicted": "review",
+    "correct": 1,
+    "latency_s": 0.202,
+    "error": ""
+  },
+  {
+    "case_id": "COM01",
+    "variant": "zero-shot",
+    "run": 1,
+    "expected": "compare",
+    "predicted": "compare",
+    "correct": 1,
+    "latency_s": 0.203,
+    "error": ""
+  },
+  {
+    "case_id": "COM02",
+    "variant": "zero-shot",
+    "run": 1,
+    "expected": "compare",
+    "predicted": "compare",
+    "correct": 1,
+    "latency_s": 0.174,
+    "error": ""
+  },
+  {
+    "case_id": "COM03",
+    "variant": "zero-shot",
+    "run": 1,
+    "expected": "compare",
+    "predicted": "compare",
+    "correct": 1,
+    "latency_s": 0.172,
+    "error": ""
+  },
+  {
+    "case_id": "COM04",
+    "variant": "zero-shot",
+    "run": 1,
+    "expected": "compare",
+    "predicted": "compare",
+    "correct": 1,
+    "latency_s": 0.198,
+    "error": ""
+  },
+  {
+    "case_id": "COM05",
+    "variant": "zero-shot",
+    "run": 1,
+    "expected": "compare",
+    "predicted": "compare",
+    "correct": 1,
+    "latency_s": 0.198,
+    "error": ""
+  },
+  {
+    "case_id": "SIM01",
+    "variant": "zero-shot",
+    "run": 1,
+    "expected": "mock_defense",
+    "predicted": "mock_defense",
+    "correct": 1,
+    "latency_s": 0.209,
+    "error": ""
+  },
+  {
+    "case_id": "SIM02",
+    "variant": "zero-shot",
+    "run": 1,
+    "expected": "mock_defense",
+    "predicted": "mock_defense",
+    "correct": 1,
+    "latency_s": 0.204,
+    "error": ""
+  },
+  {
+    "case_id": "SIM03",
+    "variant": "zero-shot",
+    "run": 1,
+    "expected": "mock_defense",
+    "predicted": "mock_defense",
+    "correct": 1,
+    "latency_s": 0.225,
+    "error": ""
+  },
+  {
+    "case_id": "SIM04",
+    "variant": "zero-shot",
+    "run": 1,
+    "expected": "mock_defense",
+    "predicted": "mock_defense",
+    "correct": 1,
+    "latency_s": 0.206,
+    "error": ""
+  },
+  {
+    "case_id": "SIM05",
+    "variant": "zero-shot",
+    "run": 1,
+    "expected": "mock_defense",
+    "predicted": "mock_defense",
+    "correct": 1,
+    "latency_s": 0.229,
+    "error": ""
+  },
+  {
+    "case_id": "REV01",
+    "variant": "few-shot",
+    "run": 1,
+    "expected": "review",
+    "predicted": "review",
+    "correct": 1,
+    "latency_s": 0.22,
+    "error": ""
+  },
+  {
+    "case_id": "REV02",
+    "variant": "few-shot",
+    "run": 1,
+    "expected": "review",
+    "predicted": "review",
+    "correct": 1,
+    "latency_s": 0.194,
+    "error": ""
+  },
+  {
+    "case_id": "REV03",
+    "variant": "few-shot",
+    "run": 1,
+    "expected": "review",
+    "predicted": "review",
+    "correct": 1,
+    "latency_s": 0.191,
+    "error": ""
+  },
+  {
+    "case_id": "REV04",
+    "variant": "few-shot",
+    "run": 1,
+    "expected": "review",
+    "predicted": "review",
+    "correct": 1,
+    "latency_s": 0.194,
+    "error": ""
+  },
+  {
+    "case_id": "REV05",
+    "variant": "few-shot",
+    "run": 1,
+    "expected": "review",
+    "predicted": "review",
+    "correct": 1,
+    "latency_s": 0.197,
+    "error": ""
+  },
+  {
+    "case_id": "COM01",
+    "variant": "few-shot",
+    "run": 1,
+    "expected": "compare",
+    "predicted": "compare",
+    "correct": 1,
+    "latency_s": 0.211,
+    "error": ""
+  },
+  {
+    "case_id": "COM02",
+    "variant": "few-shot",
+    "run": 1,
+    "expected": "compare",
+    "predicted": "compare",
+    "correct": 1,
+    "latency_s": 0.194,
+    "error": ""
+  },
+  {
+    "case_id": "COM03",
+    "variant": "few-shot",
+    "run": 1,
+    "expected": "compare",
+    "predicted": "compare",
+    "correct": 1,
+    "latency_s": 0.192,
+    "error": ""
+  },
+  {
+    "case_id": "COM04",
+    "variant": "few-shot",
+    "run": 1,
+    "expected": "compare",
+    "predicted": "compare",
+    "correct": 1,
+    "latency_s": 0.195,
+    "error": ""
+  },
+  {
+    "case_id": "COM05",
+    "variant": "few-shot",
+    "run": 1,
+    "expected": "compare",
+    "predicted": "compare",
+    "correct": 1,
+    "latency_s": 0.191,
+    "error": ""
+  },
+  {
+    "case_id": "SIM01",
+    "variant": "few-shot",
+    "run": 1,
+    "expected": "mock_defense",
+    "predicted": "mock_defense",
+    "correct": 1,
+    "latency_s": 0.238,
+    "error": ""
+  },
+  {
+    "case_id": "SIM02",
+    "variant": "few-shot",
+    "run": 1,
+    "expected": "mock_defense",
+    "predicted": "mock_defense",
+    "correct": 1,
+    "latency_s": 0.217,
+    "error": ""
+  },
+  {
+    "case_id": "SIM03",
+    "variant": "few-shot",
+    "run": 1,
+    "expected": "mock_defense",
+    "predicted": "mock_defense",
+    "correct": 1,
+    "latency_s": 0.226,
+    "error": ""
+  },
+  {
+    "case_id": "SIM04",
+    "variant": "few-shot",
+    "run": 1,
+    "expected": "mock_defense",
+    "predicted": "mock_defense",
+    "correct": 1,
+    "latency_s": 0.22,
+    "error": ""
+  },
+  {
+    "case_id": "SIM05",
+    "variant": "few-shot",
+    "run": 1,
+    "expected": "mock_defense",
+    "predicted": "mock_defense",
+    "correct": 1,
+    "latency_s": 0.258,
+    "error": ""
+  },
+  {
+    "case_id": "REV01",
+    "variant": "cot",
+    "run": 1,
+    "expected": "review",
+    "predicted": "review",
+    "correct": 1,
+    "latency_s": 0.213,
+    "error": ""
+  },
+  {
+    "case_id": "REV02",
+    "variant": "cot",
+    "run": 1,
+    "expected": "review",
+    "predicted": "review",
+    "correct": 1,
+    "latency_s": 0.196,
+    "error": ""
+  },
+  {
+    "case_id": "REV03",
+    "variant": "cot",
+    "run": 1,
+    "expected": "review",
+    "predicted": "review",
+    "correct": 1,
+    "latency_s": 0.196,
+    "error": ""
+  },
+  {
+    "case_id": "REV04",
+    "variant": "cot",
+    "run": 1,
+    "expected": "review",
+    "predicted": "review",
+    "correct": 1,
+    "latency_s": 0.194,
+    "error": ""
+  },
+  {
+    "case_id": "REV05",
+    "variant": "cot",
+    "run": 1,
+    "expected": "review",
+    "predicted": "review",
+    "correct": 1,
+    "latency_s": 0.203,
+    "error": ""
+  },
+  {
+    "case_id": "COM01",
+    "variant": "cot",
+    "run": 1,
+    "expected": "compare",
+    "predicted": "compare",
+    "correct": 1,
+    "latency_s": 0.172,
+    "error": ""
+  },
+  {
+    "case_id": "COM02",
+    "variant": "cot",
+    "run": 1,
+    "expected": "compare",
+    "predicted": "compare",
+    "correct": 1,
+    "latency_s": 0.18,
+    "error": ""
+  },
+  {
+    "case_id": "COM03",
+    "variant": "cot",
+    "run": 1,
+    "expected": "compare",
+    "predicted": "compare",
+    "correct": 1,
+    "latency_s": 0.179,
+    "error": ""
+  },
+  {
+    "case_id": "COM04",
+    "variant": "cot",
+    "run": 1,
+    "expected": "compare",
+    "predicted": "compare",
+    "correct": 1,
+    "latency_s": 0.202,
+    "error": ""
+  },
+  {
+    "case_id": "COM05",
+    "variant": "cot",
+    "run": 1,
+    "expected": "compare",
+    "predicted": "compare",
+    "correct": 1,
+    "latency_s": 0.176,
+    "error": ""
+  },
+  {
+    "case_id": "SIM01",
+    "variant": "cot",
+    "run": 1,
+    "expected": "mock_defense",
+    "predicted": "mock_defense",
+    "correct": 1,
+    "latency_s": 0.204,
+    "error": ""
+  },
+  {
+    "case_id": "SIM02",
+    "variant": "cot",
+    "run": 1,
+    "expected": "mock_defense",
+    "predicted": "mock_defense",
+    "correct": 1,
+    "latency_s": 0.213,
+    "error": ""
+  },
+  {
+    "case_id": "SIM03",
+    "variant": "cot",
+    "run": 1,
+    "expected": "mock_defense",
+    "predicted": "mock_defense",
+    "correct": 1,
+    "latency_s": 0.206,
+    "error": ""
+  },
+  {
+    "case_id": "SIM04",
+    "variant": "cot",
+    "run": 1,
+    "expected": "mock_defense",
+    "predicted": "mock_defense",
+    "correct": 1,
+    "latency_s": 0.213,
+    "error": ""
+  },
+  {
+    "case_id": "SIM05",
+    "variant": "cot",
+    "run": 1,
+    "expected": "mock_defense",
+    "predicted": "mock_defense",
+    "correct": 1,
+    "latency_s": 0.209,
+    "error": ""
+  }
+]

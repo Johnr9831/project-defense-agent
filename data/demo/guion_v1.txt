@@ -1,0 +1,5 @@
+Todas las pruebas fueron exitosas. La aplicación usa SQLite.
+
+El sistema funciona muy bien. El sistema funciona correctamente.
+
+La aplicación puede atender a cien usuarios simultáneos.

@@ -1,0 +1,6 @@
+langchain-core>=1,<2
+langchain-ollama>=1,<2
+langgraph>=1,<2
+pydantic>=2.7,<3
+pypdf>=5,<7
+scikit-learn>=1.5,<2

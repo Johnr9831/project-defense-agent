@@ -1,0 +1,5 @@
+Todas las comprobaciones terminaron correctamente. La aplicación usa SQLite.
+
+Podemos probar el sistema con un conjunto pequeño de datos. Hay limitaciones.
+
+La aplicación puede atender a cien usuarios simultáneos. Todas las pruebas se hicieron con datos de producción.

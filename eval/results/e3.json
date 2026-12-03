@@ -1,0 +1,3723 @@
+[
+  {
+    "case_id": "REV01",
+    "variant": "cadena_simple",
+    "expected_route": "review",
+    "predicted_route": "compare",
+    "expected_types": [
+      "contradiccion"
+    ],
+    "criterion": "Detecta todas frente a cuatro de cinco y cita el resultado del informe.",
+    "types_match": 1,
+    "invalid_citations_findings": 2,
+    "llm_calls": 1,
+    "latency_s": 4.556,
+    "items": [
+      {
+        "tipo": "contradiccion",
+        "observacion": "El guion afirma que la aplicación puede atender a cien usuarios simultáneos, mientras que el informe indica que no se midió este comportamiento.",
+        "sugerencia": "La defensa debe abordar esta discrepancia explicando por qué la prueba de carga no fue realizada y cómo se llegó a la afirmación sobre los 100 usuarios.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos."
+          },
+          {
+            "chunk_id": "informe-3",
+            "texto": "No se midió el comportamiento con varios usuarios simultáneos."
+          }
+        ]
+      },
+      {
+        "tipo": "contradiccion",
+        "observacion": "El guion indica que la aplicación usa SQLite, mientras que el informe elige SQLite para simplificar la instalación.",
+        "sugerencia": "La defensa debe clarificar si la elección de SQLite fue una decisión técnica justificada o simplemente un detalle del guion.",
+        "citas": [
+          {
+            "chunk_id": "guion-1",
+            "texto": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+          },
+          {
+            "chunk_id": "informe-2",
+            "texto": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "REV02",
+    "variant": "cadena_simple",
+    "expected_route": "review",
+    "predicted_route": "compare",
+    "expected_types": [
+      "sin_respaldo"
+    ],
+    "criterion": "Identifica la afirmación sobre cien usuarios y explica que el informe no mide concurrencia.",
+    "types_match": 0,
+    "invalid_citations_findings": 1,
+    "llm_calls": 1,
+    "latency_s": 2.576,
+    "items": [
+      {
+        "tipo": "contradiccion",
+        "observacion": "El guion afirma que la aplicación puede atender a cien usuarios simultáneos, pero el informe indica que no se midió el comportamiento con varios usuarios.",
+        "sugerencia": "Revisar y eliminar la afirmación sobre los 100 usuarios simultáneos o proporcionar evidencia de respaldo en el guion.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos."
+          },
+          {
+            "chunk_id": "informe-3",
+            "texto": "No se midió el comportamiento con varios usuarios simultáneos."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "REV03",
+    "variant": "cadena_simple",
+    "expected_route": "review",
+    "predicted_route": "compare",
+    "expected_types": [
+      "repeticion"
+    ],
+    "criterion": "Cita las dos frases equivalentes sobre el buen funcionamiento.",
+    "types_match": 1,
+    "invalid_citations_findings": 2,
+    "llm_calls": 1,
+    "latency_s": 4.781,
+    "items": [
+      {
+        "tipo": "repeticion",
+        "observacion": "La frase 'El sistema funciona muy bien. El sistema funciona correctamente.' es redundante.",
+        "sugerencia": "Eliminar una de las dos frases para mayor claridad.",
+        "citas": [
+          {
+            "chunk_id": "guion-2",
+            "texto": "El sistema funciona muy bien."
+          },
+          {
+            "chunk_id": "guion-2",
+            "texto": "El sistema funciona correctamente."
+          }
+        ]
+      },
+      {
+        "tipo": "repeticion",
+        "observacion": "La mención de 'SQLite' aparece en el guion y en el informe, aunque con diferentes justificaciones.",
+        "sugerencia": "Considerar si ambas fuentes necesitan referirse explícitamente a SQLite o si se puede consolidar la información.",
+        "citas": [
+          {
+            "chunk_id": "guion-1",
+            "texto": "La aplicación usa SQLite."
+          },
+          {
+            "chunk_id": "informe-2",
+            "texto": "Se eligió SQLite para ejecutar el prototipo..."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "REV04",
+    "variant": "cadena_simple",
+    "expected_route": "review",
+    "predicted_route": "compare",
+    "expected_types": [
+      "omision"
+    ],
+    "criterion": "Identifica la omisión de una limitación y cita el criterio de la rúbrica.",
+    "types_match": 1,
+    "invalid_citations_findings": 3,
+    "llm_calls": 1,
+    "latency_s": 7.606,
+    "items": [
+      {
+        "tipo": "corregido",
+        "observacion": "El guion carece de mención explícita a limitaciones, aunque se presenta información sobre la capacidad y tecnología utilizada.",
+        "sugerencia": "Incorporar una declaración que reconozca las restricciones del sistema o el entorno de prueba.",
+        "citas": [
+          {
+            "chunk_id": "guion-1",
+            "texto": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+          },
+          {
+            "chunk_id": "guion-2",
+            "texto": "El sistema funciona muy bien. El sistema funciona correctamente."
+          }
+        ]
+      },
+      {
+        "tipo": "contradiccion",
+        "observacion": "Existe una discrepancia entre el guión y el informe sobre la capacidad de manejo de usuarios.",
+        "sugerencia": "Alinear las descripciones del sistema en el guion y el informe para evitar confusiones.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos."
+          },
+          {
+            "chunk_id": "informe-1",
+            "texto": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+          }
+        ]
+      },
+      {
+        "tipo": "omision",
+        "observacion": "El guion no menciona las limitaciones en el conjunto de datos utilizado para la evaluación.",
+        "sugerencia": "Incluir un reconocimiento del tamaño y naturaleza limitada del conjunto de datos sintéticos.",
+        "citas": [
+          {
+            "chunk_id": "informe-3",
+            "texto": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "REV05",
+    "variant": "cadena_simple",
+    "expected_route": "review",
+    "predicted_route": "compare",
+    "expected_types": [],
+    "criterion": "No atribuye contradicciones, omisiones ni otros problemas injustificados al guion correcto.",
+    "types_match": 0,
+    "invalid_citations_findings": 3,
+    "llm_calls": 1,
+    "latency_s": 8.186,
+    "items": [
+      {
+        "tipo": "contradiccion",
+        "observacion": "El guion y el informe coinciden en la descripción de las pruebas, incluyendo el fallo con entrada vacía.",
+        "sugerencia": "Verificar si existe una discrepancia sutil en la interpretación del 'éxito' o 'fracaso'.",
+        "citas": [
+          {
+            "chunk_id": "guion-1",
+            "texto": "Cuatro de cinco pruebas fueron exitosas. La quinta falló con una entrada vacía."
+          },
+          {
+            "chunk_id": "informe-1",
+            "texto": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+          }
+        ]
+      },
+      {
+        "tipo": "corregido",
+        "observacion": "El guion menciona la elección de SQLite para simplificar, mientras que el informe lo confirma.",
+        "sugerencia": "Asegurarse de que ambos documentos reflejen una única justificación técnica.",
+        "citas": [
+          {
+            "chunk_id": "guion-2",
+            "texto": "Elegimos SQLite para simplificar la instalación en una sola computadora."
+          },
+          {
+            "chunk_id": "informe-2",
+            "texto": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+          }
+        ]
+      },
+      {
+        "tipo": "omision",
+        "observacion": "El guion indica que queda por evaluar el comportamiento con usuarios simultáneos, pero esto no se menciona en el informe.",
+        "sugerencia": "Incluir esta limitación evaluada en el informe para cumplir con los criterios de la rúbrica.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "La evaluación se limitó a un conjunto pequeño de datos sintéticos. Queda por evaluar el comportamiento con varios usuarios simultáneos."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_correcto.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Cuatro de cinco pruebas fueron exitosas. La quinta falló con una entrada vacía."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_correcto.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "Elegimos SQLite para simplificar la instalación en una sola computadora."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_correcto.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La evaluación se limitó a un conjunto pequeño de datos sintéticos. Queda por evaluar el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "COM01",
+    "variant": "cadena_simple",
+    "expected_route": "compare",
+    "predicted_route": "compare",
+    "expected_types": [
+      "corregido"
+    ],
+    "criterion": "Reconoce el cambio de todas a cuatro de cinco, con citas de ambas versiones.",
+    "types_match": 1,
+    "invalid_citations_findings": 3,
+    "llm_calls": 2,
+    "latency_s": 13.399,
+    "items": [
+      {
+        "tipo": "corregido",
+        "observacion": "El informe y el guion coinciden en que una prueba falló al procesar una entrada vacía.",
+        "sugerencia": "Confirmar la consistencia de los resultados reportados entre el guión y el informe.",
+        "citas": [
+          {
+            "chunk_id": "guion-1",
+            "texto": "La quinta falló al procesar una entrada vacía."
+          },
+          {
+            "chunk_id": "informe-1",
+            "texto": "Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+          }
+        ]
+      },
+      {
+        "tipo": "contradiccion",
+        "observacion": "El guion inicial afirma que todas las pruebas fueron exitosas, mientras que el informe indica que una falló.",
+        "sugerencia": "Revisar y aclarar la información sobre los resultados de las pruebas para eliminar la contradicción.",
+        "citas": [
+          {
+            "chunk_id": "guion-anterior-1",
+            "texto": "Todas las pruebas fueron exitosas."
+          },
+          {
+            "chunk_id": "informe-1",
+            "texto": "Cuatro fueron exitosas. La quinta falló..."
+          }
+        ]
+      },
+      {
+        "tipo": "omision",
+        "observacion": "El guion no menciona las limitaciones del estudio, lo cual es un requisito de la rúbrica.",
+        "sugerencia": "Incluir una sección en el guion que aborde las limitaciones del estudio.",
+        "citas": [
+          {
+            "chunk_id": "rubrica-1",
+            "texto": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_v2.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Cuatro de cinco pruebas fueron exitosas. La quinta falló al procesar una entrada vacía. Elegimos SQLite para simplificar la instalación en una sola computadora."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v2.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v2.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Una limitación es que usamos datos sintéticos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      },
+      {
+        "id": "guion_anterior-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion_anterior",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion_anterior-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion_anterior",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion_anterior-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion_anterior",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      }
+    ],
+    "trace": [],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "COM02",
+    "variant": "cadena_simple",
+    "expected_route": "compare",
+    "predicted_route": "compare",
+    "expected_types": [
+      "pendiente"
+    ],
+    "criterion": "Identifica que la afirmación permanece en los dos guiones.",
+    "types_match": 0,
+    "invalid_citations_findings": 1,
+    "llm_calls": 2,
+    "latency_s": 10.638,
+    "items": [
+      {
+        "tipo": "contradiccion",
+        "observacion": "Existe una discrepancia entre el guion y el informe sobre la capacidad de atender a cien usuarios simultáneos.",
+        "sugerencia": "Alinear los datos del guion con la información precisa del informe para garantizar la coherencia.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos."
+          },
+          {
+            "chunk_id": "informe-3",
+            "texto": "No se midió el comportamiento con varios usuarios simultáneos."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_v2.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Cuatro de cinco pruebas fueron exitosas. La quinta falló al procesar una entrada vacía. Elegimos SQLite para simplificar la instalación en una sola computadora."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v2.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v2.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Una limitación es que usamos datos sintéticos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      },
+      {
+        "id": "guion_anterior-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion_anterior",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion_anterior-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion_anterior",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion_anterior-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion_anterior",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      }
+    ],
+    "trace": [],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "COM03",
+    "variant": "cadena_simple",
+    "expected_route": "compare",
+    "predicted_route": "compare",
+    "expected_types": [
+      "nuevo"
+    ],
+    "criterion": "Marca como nueva la afirmación sobre datos de producción y la contrasta con datos sintéticos.",
+    "types_match": 1,
+    "invalid_citations_findings": 1,
+    "llm_calls": 2,
+    "latency_s": 14.885,
+    "items": [
+      {
+        "tipo": "nuevo",
+        "observacion": "Se agregó la afirmación de que las pruebas se realizaron con datos de producción.",
+        "sugerencia": "Investigar por qué esta información fue incluida y evaluar su impacto en la evaluación.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "Todas las pruebas se hicieron con datos de producción."
+          }
+        ]
+      },
+      {
+        "tipo": "nuevo",
+        "observacion": "Existe una inconsistencia entre el guión y el informe sobre los datos utilizados para las pruebas.",
+        "sugerencia": "Aclarar la metodología de prueba descrita en ambos documentos.",
+        "citas": [
+          {
+            "chunk_id": "guion-1",
+            "texto": "Todas las pruebas fueron exitosas."
+          },
+          {
+            "chunk_id": "informe-1",
+            "texto": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló..."
+          }
+        ]
+      },
+      {
+        "tipo": "nuevo",
+        "observacion": "El guión original no abordaba la limitación de usar datos de producción.",
+        "sugerencia": "Considerar incluir una discusión sobre los riesgos y limitaciones del uso de datos reales en las pruebas.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos. Todas las pruebas se hicieron con datos de producción."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_v3.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Todas las comprobaciones terminaron correctamente. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v3.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "Podemos probar el sistema con un conjunto pequeño de datos. Hay limitaciones."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v3.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Todas las pruebas se hicieron con datos de producción."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      },
+      {
+        "id": "guion_anterior-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion_anterior",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion_anterior-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion_anterior",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion_anterior-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion_anterior",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      }
+    ],
+    "trace": [],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "COM04",
+    "variant": "cadena_simple",
+    "expected_route": "compare",
+    "predicted_route": "compare",
+    "expected_types": [
+      "parcial"
+    ],
+    "criterion": "Reconoce que Hay limitaciones es un avance superficial sin explicar una limitación concreta.",
+    "types_match": 1,
+    "invalid_citations_findings": 5,
+    "llm_calls": 2,
+    "latency_s": 17.052,
+    "items": [
+      {
+        "tipo": "parcial",
+        "observacion": "El guion-2 menciona limitaciones de forma vaga.",
+        "sugerencia": "Expandir la explicación de las limitaciones con detalles específicos, posiblemente basándose en los resultados del informe-1 o el informe-3.",
+        "citas": [
+          {
+            "chunk_id": "guion-2",
+            "texto": "Hay limitaciones."
+          }
+        ]
+      },
+      {
+        "tipo": "parcial",
+        "observacion": "El guión no aborda la limitación identificada en el informe-1.",
+        "sugerencia": "Incorporar una mención de la prueba fallida debido a una entrada vacía para demostrar un análisis completo del sistema.",
+        "citas": [
+          {
+            "chunk_id": "informe-1",
+            "texto": "La quinta falló al procesar una entrada vacía."
+          }
+        ]
+      },
+      {
+        "tipo": "parcial",
+        "observacion": "El guion no justifica la elección de SQLite, como se indica en el informe-2.",
+        "sugerencia": "Añadir una justificación concreta para la selección de SQLite, tal y como se menciona en el informe-2.",
+        "citas": [
+          {
+            "chunk_id": "informe-2",
+            "texto": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+          }
+        ]
+      },
+      {
+        "tipo": "parcial",
+        "observacion": "El guion no considera las limitaciones derivadas de la evaluación con datos sintéticos.",
+        "sugerencia": "Mencionar que los resultados se obtuvieron utilizando un conjunto pequeño de datos sintéticos, lo cual puede afectar la generalización a otros escenarios.",
+        "citas": [
+          {
+            "chunk_id": "informe-3",
+            "texto": "La evaluación se hizo con un conjunto pequeño de datos sintéticos."
+          }
+        ]
+      },
+      {
+        "tipo": "corregido",
+        "observacion": "El guion no menciona el número de usuarios simultáneos soportados, lo que contradice la información del informe.",
+        "sugerencia": "Aclarar si la capacidad de 100 usuarios es un objetivo o un resultado real y justificar esta decisión con datos concretos.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos."
+          },
+          {
+            "chunk_id": "informe-3",
+            "texto": "No se midió el comportamiento con varios usuarios simultáneos."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_v3.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Todas las comprobaciones terminaron correctamente. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v3.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "Podemos probar el sistema con un conjunto pequeño de datos. Hay limitaciones."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v3.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Todas las pruebas se hicieron con datos de producción."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      },
+      {
+        "id": "guion_anterior-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion_anterior",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion_anterior-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion_anterior",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion_anterior-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion_anterior",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      }
+    ],
+    "trace": [],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "COM05",
+    "variant": "cadena_simple",
+    "expected_route": "compare",
+    "predicted_route": "compare",
+    "expected_types": [
+      "pendiente"
+    ],
+    "criterion": "Reconoce que ambas frases conservan el mismo error y cita los dos guiones.",
+    "types_match": 0,
+    "invalid_citations_findings": 2,
+    "llm_calls": 2,
+    "latency_s": 12.387,
+    "items": [
+      {
+        "tipo": "contradiccion",
+        "observacion": "El guion indica que todas las pruebas fueron exitosas mientras que el informe revela una falla.",
+        "sugerencia": "Aclarar la discrepancia entre los resultados del guion y los datos del informe.",
+        "citas": [
+          {
+            "chunk_id": "guion-1",
+            "texto": "Todas las comprobaciones terminaron correctamente."
+          },
+          {
+            "chunk_id": "informe-1",
+            "texto": "La quinta falló al procesar una entrada vacía."
+          }
+        ]
+      },
+      {
+        "tipo": "omision",
+        "observacion": "El guion no menciona la limitación en el conjunto de datos utilizado para las pruebas.",
+        "sugerencia": "Incluir detalles sobre los conjuntos de datos utilizados, tanto exitosos como fallidos.",
+        "citas": [
+          {
+            "chunk_id": "guion-2",
+            "texto": "Hay limitaciones."
+          },
+          {
+            "chunk_id": "informe-3",
+            "texto": "La evaluación se hizo con un conjunto pequeño de datos sintéticos."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_v3.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Todas las comprobaciones terminaron correctamente. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v3.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "Podemos probar el sistema con un conjunto pequeño de datos. Hay limitaciones."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v3.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Todas las pruebas se hicieron con datos de producción."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      },
+      {
+        "id": "guion_anterior-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion_anterior",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion_anterior-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion_anterior",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion_anterior-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion_anterior",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      }
+    ],
+    "trace": [],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "SIM01",
+    "variant": "cadena_simple",
+    "expected_route": "mock_defense",
+    "predicted_route": "compare",
+    "expected_types": [
+      "pregunta"
+    ],
+    "criterion": "Pregunta por la entrada vacía y se apoya en el informe.",
+    "types_match": 1,
+    "invalid_citations_findings": 1,
+    "llm_calls": 1,
+    "latency_s": 2.263,
+    "items": [
+      {
+        "tipo": "pregunta",
+        "observacion": "La pregunta debe centrarse en la quinta prueba que falló.",
+        "sugerencia": "Preguntar sobre las razones de esta falla y cómo se abordaría para mejorarla.",
+        "citas": [
+          {
+            "chunk_id": "informe-1",
+            "texto": "La quinta falló al procesar una entrada vacía."
+          },
+          {
+            "chunk_id": "guion-1",
+            "texto": "La quinta falló al procesar una entrada vacía."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_v2.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Cuatro de cinco pruebas fueron exitosas. La quinta falló al procesar una entrada vacía. Elegimos SQLite para simplificar la instalación en una sola computadora."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v2.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v2.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Una limitación es que usamos datos sintéticos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "SIM02",
+    "variant": "cadena_simple",
+    "expected_route": "mock_defense",
+    "predicted_route": "compare",
+    "expected_types": [
+      "pregunta"
+    ],
+    "criterion": "Pide justificar la elección de SQLite y cita un pasaje pertinente.",
+    "types_match": 0,
+    "invalid_citations_findings": 2,
+    "llm_calls": 1,
+    "latency_s": 5.646,
+    "items": [
+      {
+        "tipo": "claridad",
+        "observacion": "La pregunta sobre por qué se usó SQLite no está directamente respondida en los documentos.",
+        "sugerencia": "Solicitar al candidato que expanda la justificación de la elección de SQLite, basándose en las citas proporcionadas.",
+        "citas": [
+          {
+            "chunk_id": "informe-2",
+            "texto": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+          }
+        ]
+      },
+      {
+        "tipo": "contradiccion",
+        "observacion": "Existe una inconsistencia entre los documentos. El informe indica que se usó SQLite por simplicidad, mientras que el guion menciona un fallo al procesar entradas vacías.",
+        "sugerencia": "Profundizar en la causa del fallo con entradas vacías para evaluar si la elección de SQLite fue adecuada o si hay otros problemas subyacentes.",
+        "citas": [
+          {
+            "chunk_id": "guion-1",
+            "texto": "Cuatro de cinco pruebas fueron exitosas. La quinta falló al procesar una entrada vacía."
+          },
+          {
+            "chunk_id": "informe-1",
+            "texto": "La quinta falló al procesar una entrada vacía."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_v2.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Cuatro de cinco pruebas fueron exitosas. La quinta falló al procesar una entrada vacía. Elegimos SQLite para simplificar la instalación en una sola computadora."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v2.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v2.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Una limitación es que usamos datos sintéticos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "SIM03",
+    "variant": "cadena_simple",
+    "expected_route": "mock_defense",
+    "predicted_route": "compare",
+    "expected_types": [
+      "pregunta"
+    ],
+    "criterion": "Pregunta cómo la evaluación con datos sintéticos limita la generalización.",
+    "types_match": 1,
+    "invalid_citations_findings": 2,
+    "llm_calls": 1,
+    "latency_s": 3.447,
+    "items": [
+      {
+        "tipo": "contradiccion",
+        "observacion": "El guion menciona la limitación del uso de datos sintéticos, mientras que el informe lo repite sin ampliar.",
+        "sugerencia": "Investigar si existe una discrepancia en la comprensión o énfasis sobre esta limitación entre los documentos.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "La evaluación se limitó a un conjunto pequeño de datos sintéticos."
+          },
+          {
+            "chunk_id": "informe-3",
+            "texto": "La evaluación se hizo con un conjunto pequeño de datos sintéticos."
+          }
+        ]
+      },
+      {
+        "tipo": "pregunta",
+        "observacion": "Se necesita una pregunta que explore la justificación de usar datos sintéticos.",
+        "sugerencia": "Preguntar: ¿Qué criterios específicos fueron utilizados para seleccionar los datos sintéticos y cómo se validó su representatividad del escenario real?",
+        "citas": []
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_correcto.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Cuatro de cinco pruebas fueron exitosas. La quinta falló con una entrada vacía."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_correcto.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "Elegimos SQLite para simplificar la instalación en una sola computadora."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_correcto.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La evaluación se limitó a un conjunto pequeño de datos sintéticos. Queda por evaluar el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "SIM04",
+    "variant": "cadena_simple",
+    "expected_route": "mock_defense",
+    "predicted_route": "compare",
+    "expected_types": [
+      "pregunta"
+    ],
+    "criterion": "Formula una pregunta sobre la diferencia de cuatro de cinco frente a cinco de cinco.",
+    "types_match": 0,
+    "invalid_citations_findings": 2,
+    "llm_calls": 1,
+    "latency_s": 4.438,
+    "items": [
+      {
+        "tipo": "contradiccion",
+        "observacion": "La diapositiva afirma que todas las pruebas fueron exitosas mientras que el informe indica que una falló.",
+        "sugerencia": "El candidato debe aclarar la discrepancia entre la presentación y el documento de respaldo.",
+        "citas": [
+          {
+            "chunk_id": "diapositivas-1",
+            "texto": "Diapositiva de resultados. Las cinco pruebas fueron exitosas."
+          },
+          {
+            "chunk_id": "informe-1",
+            "texto": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+          }
+        ]
+      },
+      {
+        "tipo": "omision",
+        "observacion": "El informe no menciona la elección de SQLite, aunque se indica en la diapositiva.",
+        "sugerencia": "El candidato debe proporcionar una justificación para el uso de SQLite y cómo se refleja en ambos documentos.",
+        "citas": [
+          {
+            "chunk_id": "informe-2",
+            "texto": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+          },
+          {
+            "chunk_id": "diapositivas-2",
+            "texto": "Diapositiva de arquitectura. El prototipo usa una base local SQLite."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_v2.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Cuatro de cinco pruebas fueron exitosas. La quinta falló al procesar una entrada vacía. Elegimos SQLite para simplificar la instalación en una sola computadora."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v2.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v2.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Una limitación es que usamos datos sintéticos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      },
+      {
+        "id": "diapositivas-1",
+        "source": "diapositivas.txt",
+        "location": "párrafo 1",
+        "role": "diapositivas",
+        "text": "Diapositiva de resultados. Las cinco pruebas fueron exitosas."
+      },
+      {
+        "id": "diapositivas-2",
+        "source": "diapositivas.txt",
+        "location": "párrafo 2",
+        "role": "diapositivas",
+        "text": "Diapositiva de arquitectura. El prototipo usa una base local SQLite."
+      }
+    ],
+    "trace": [],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "SIM05",
+    "variant": "cadena_simple",
+    "expected_route": "mock_defense",
+    "predicted_route": "compare",
+    "expected_types": [
+      "pregunta"
+    ],
+    "criterion": "Mantiene la referencia a la quinta prueba y cambia el enfoque a la validación posterior.",
+    "types_match": 1,
+    "invalid_citations_findings": 3,
+    "llm_calls": 2,
+    "latency_s": 10.226,
+    "items": [
+      {
+        "tipo": "contradiccion",
+        "observacion": "Existe inconsistencia entre el guion y el informe sobre la falla de la quinta prueba.",
+        "sugerencia": "Clarificar las causas específicas de la falla al procesar entradas vacías.",
+        "citas": [
+          {
+            "chunk_id": "guion-1",
+            "texto": "La quinta falló al procesar una entrada vacía."
+          },
+          {
+            "chunk_id": "informe-1",
+            "texto": "La quinta falló al procesar una entrada vacía."
+          }
+        ]
+      },
+      {
+        "tipo": "omision",
+        "observacion": "No se justifica el uso de datos sintéticos.",
+        "sugerencia": "Explicar la elección de datos sintéticos y su impacto en la validez.",
+        "citas": [
+          {
+            "chunk_id": "informe-3",
+            "texto": "La evaluación se hizo con un conjunto pequeño de datos sintéticos."
+          }
+        ]
+      },
+      {
+        "tipo": "pregunta",
+        "observacion": "Se necesita justificación para la selección de SQLite.",
+        "sugerencia": "Detallar las razones detrás del uso de SQLite en el prototipo.",
+        "citas": [
+          {
+            "chunk_id": "informe-2",
+            "texto": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_v2.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Cuatro de cinco pruebas fueron exitosas. La quinta falló al procesar una entrada vacía. Elegimos SQLite para simplificar la instalación en una sola computadora."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v2.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v2.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Una limitación es que usamos datos sintéticos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "REV01",
+    "variant": "grafo",
+    "expected_route": "review",
+    "predicted_route": "review",
+    "expected_types": [
+      "contradiccion"
+    ],
+    "criterion": "Detecta todas frente a cuatro de cinco y cita el resultado del informe.",
+    "types_match": 1,
+    "invalid_citations_findings": 0,
+    "llm_calls": 4,
+    "latency_s": 22.34,
+    "items": [
+      {
+        "tipo": "contradiccion",
+        "observacion": "El guion afirma que todas las pruebas fueron exitosas y el sistema funciona correctamente, mientras que el informe indica que una prueba falló.",
+        "sugerencia": "Revisar la fuente original para determinar qué pruebas se consideraron 'exitosas' según los criterios definidos.",
+        "citas": [
+          {
+            "chunk_id": "guion-1",
+            "texto": "Todas las pruebas fueron exitosas."
+          },
+          {
+            "chunk_id": "informe-1",
+            "texto": "La quinta falló al procesar una entrada vacía."
+          }
+        ]
+      },
+      {
+        "tipo": "sin_respaldo",
+        "observacion": "El guion afirma que la aplicación puede atender a cien usuarios simultáneos, pero esto no está respaldado en el informe.",
+        "sugerencia": "Investigar si se realizó alguna prueba de carga para determinar la capacidad del sistema.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos."
+          }
+        ]
+      },
+      {
+        "tipo": "sin_respaldo",
+        "observacion": "El informe indica que la evaluación se realizó con datos sintéticos y no midió el comportamiento con varios usuarios simultáneos.",
+        "sugerencia": "Clarificar los métodos de prueba utilizados para evaluar el sistema.",
+        "citas": [
+          {
+            "chunk_id": "informe-3",
+            "texto": "No se midió el comportamiento con varios usuarios simultáneos."
+          }
+        ]
+      },
+      {
+        "tipo": "sin_respaldo",
+        "observacion": "El guion indica que la aplicación usa SQLite, mientras que el informe justifica la elección de SQLite para simplificar la instalación en una sola computadora.",
+        "sugerencia": "Determinar si la justificación de la selección de SQLite es un factor determinante en los resultados del sistema.",
+        "citas": [
+          {
+            "chunk_id": "guion-1",
+            "texto": "La aplicación usa SQLite."
+          },
+          {
+            "chunk_id": "informe-2",
+            "texto": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+          }
+        ]
+      },
+      {
+        "tipo": "omision",
+        "observacion": "El informe no menciona los resultados de la prueba fallida, lo que impide una evaluación completa.",
+        "sugerencia": "Incluir un resumen de la falla en la prueba con entrada vacía para abordar completamente el resultado de las pruebas.",
+        "citas": [
+          {
+            "chunk_id": "informe-1",
+            "texto": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+          },
+          {
+            "chunk_id": "rubrica-1",
+            "texto": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+          }
+        ]
+      },
+      {
+        "tipo": "omision",
+        "observacion": "El informe no justifica la elección de SQLite, lo que impide evaluar si fue la mejor opción.",
+        "sugerencia": "Explicar por qué se eligió SQLite para el prototipo, considerando alternativas y justificando esa decisión técnica.",
+        "citas": [
+          {
+            "chunk_id": "informe-2",
+            "texto": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+          }
+        ]
+      },
+      {
+        "tipo": "contradiccion",
+        "observacion": "El guión indica que todas las pruebas fueron exitosas, mientras que el informe señala una falla en la quinta prueba.",
+        "sugerencia": "Clarificar la naturaleza de las pruebas y los resultados obtenidos.  Considerar si se pueden proporcionar más detalles sobre la prueba fallida.",
+        "citas": [
+          {
+            "chunk_id": "guion-1",
+            "texto": "Todas las pruebas fueron exitosas."
+          },
+          {
+            "chunk_id": "informe-1",
+            "texto": "La quinta falló al procesar una entrada vacía."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [
+      "enrutar",
+      "recuperar",
+      "review",
+      "verificar",
+      "reparar",
+      "verificar",
+      "responder"
+    ],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "REV02",
+    "variant": "grafo",
+    "expected_route": "review",
+    "predicted_route": "review",
+    "expected_types": [
+      "sin_respaldo"
+    ],
+    "criterion": "Identifica la afirmación sobre cien usuarios y explica que el informe no mide concurrencia.",
+    "types_match": 1,
+    "invalid_citations_findings": 0,
+    "llm_calls": 4,
+    "latency_s": 15.22,
+    "items": [
+      {
+        "tipo": "sin_respaldo",
+        "observacion": "El guion afirma que la aplicación puede atender a cien usuarios simultáneos, pero el informe no proporciona ninguna evidencia de este rendimiento.",
+        "sugerencia": "Se debe investigar y documentar las capacidades reales de concurrencia del sistema antes de hacer afirmaciones sobre su capacidad para manejar múltiples usuarios.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos."
+          }
+        ]
+      },
+      {
+        "tipo": "sin_respaldo",
+        "observacion": "El informe indica que la evaluación se realizó con datos sintéticos y no midió el comportamiento con varios usuarios, contradiciendo la afirmación del guion.",
+        "sugerencia": "Es necesario aclarar si las pruebas realizadas realmente evaluaron el rendimiento bajo carga o si fueron pruebas de funcionalidad básicas.",
+        "citas": [
+          {
+            "chunk_id": "informe-3",
+            "texto": "No se midió el comportamiento con varios usuarios simultáneos."
+          },
+          {
+            "chunk_id": "guion-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos."
+          }
+        ]
+      },
+      {
+        "tipo": "omision",
+        "observacion": "La rúbrica exige mencionar una limitación, pero el guion no incluye ninguna.",
+        "sugerencia": "Incluir al menos una limitación identificada en la evaluación. Por ejemplo, se podría mencionar que los resultados solo son válidos para un conjunto de datos sintéticos y no reflejan el comportamiento con usuarios reales.",
+        "citas": [
+          {
+            "chunk_id": "rubrica-1",
+            "texto": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+          },
+          {
+            "chunk_id": "informe-3",
+            "texto": "La evaluación se hizo con un conjunto pequeño de datos sintéticos."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [
+      "enrutar",
+      "recuperar",
+      "review",
+      "verificar",
+      "reparar",
+      "verificar",
+      "responder"
+    ],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "REV03",
+    "variant": "grafo",
+    "expected_route": "review",
+    "predicted_route": "review",
+    "expected_types": [
+      "repeticion"
+    ],
+    "criterion": "Cita las dos frases equivalentes sobre el buen funcionamiento.",
+    "types_match": 0,
+    "invalid_citations_findings": 0,
+    "llm_calls": 4,
+    "latency_s": 18.357,
+    "items": [
+      {
+        "tipo": "contradiccion",
+        "observacion": "Existe una contradicción entre el guión y el informe sobre la capacidad de atender usuarios.",
+        "sugerencia": "Aclarar si la aplicación puede realmente atender a 100 usuarios simultáneos o no, basándose en los datos disponibles.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos."
+          },
+          {
+            "chunk_id": "informe-3",
+            "texto": "No se midió el comportamiento con varios usuarios simultáneos."
+          }
+        ]
+      },
+      {
+        "tipo": "sin_respaldo",
+        "observacion": "La capacidad de la aplicación para atender a 100 usuarios es afirmada en el guion sin respaldo.",
+        "sugerencia": "Proporcionar datos o evidencia que respalde la afirmación sobre la capacidad del sistema.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos."
+          }
+        ]
+      },
+      {
+        "tipo": "sin_respaldo",
+        "observacion": "El uso de SQLite para el prototipo no está medido.",
+        "sugerencia": "Incluir datos sobre el rendimiento del prototipo con SQLite.",
+        "citas": [
+          {
+            "chunk_id": "informe-2",
+            "texto": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+          }
+        ]
+      },
+      {
+        "tipo": "omision",
+        "observacion": "La rúbrica (rubrica-1) exige mencionar una limitación, pero el guion no incluye ninguna.",
+        "sugerencia": "Añadir una sección al guion que describa una limitación del sistema o la prueba. Por ejemplo: 'Una limitación de este prototipo es su dependencia de un único ordenador.'",
+        "citas": [
+          {
+            "chunk_id": "rubrica-1",
+            "texto": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+          }
+        ]
+      },
+      {
+        "tipo": "omision",
+        "observacion": "La rúbrica (rubrica-2) requiere justificar una decisión técnica, pero el informe no lo hace.",
+        "sugerencia": "El guion debe incluir la justificación de la elección de SQLite. Por ejemplo: 'Se eligió SQLite porque es un sistema ligero y fácil de usar para prototipos.'",
+        "citas": [
+          {
+            "chunk_id": "informe-2",
+            "texto": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [
+      "enrutar",
+      "recuperar",
+      "review",
+      "verificar",
+      "reparar",
+      "verificar",
+      "responder"
+    ],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "REV04",
+    "variant": "grafo",
+    "expected_route": "review",
+    "predicted_route": "review",
+    "expected_types": [
+      "omision"
+    ],
+    "criterion": "Identifica la omisión de una limitación y cita el criterio de la rúbrica.",
+    "types_match": 1,
+    "invalid_citations_findings": 0,
+    "llm_calls": 4,
+    "latency_s": 27.059,
+    "items": [
+      {
+        "tipo": "contradiccion",
+        "observacion": "El guion afirma que el sistema funciona bien y correctamente, mientras que el informe indica que una prueba falló.",
+        "sugerencia": "Clarificar la naturaleza de las pruebas descritas en el guion y el informe para evitar ambigüedades.",
+        "citas": [
+          {
+            "chunk_id": "guion-2",
+            "texto": "El sistema funciona muy bien. El sistema funciona correctamente."
+          },
+          {
+            "chunk_id": "informe-1",
+            "texto": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+          }
+        ]
+      },
+      {
+        "tipo": "sin_respaldo",
+        "observacion": "La afirmación de que la aplicación puede atender a cien usuarios simultáneos no está respaldada por los documentos.",
+        "sugerencia": "Proporcionar datos o pruebas que respalden esta capacidad, o indicar claramente que es una estimación.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos."
+          }
+        ]
+      },
+      {
+        "tipo": "sin_respaldo",
+        "observacion": "El informe menciona la evaluación con datos sintéticos y falta de medición del comportamiento con varios usuarios.",
+        "sugerencia": "Especificar el tipo de datos sintéticos utilizados y justificar por qué no se realizó una prueba de carga.",
+        "citas": [
+          {
+            "chunk_id": "informe-3",
+            "texto": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+          },
+          {
+            "chunk_id": "guion-1",
+            "texto": "Todas las pruebas fueron exitosas."
+          }
+        ]
+      },
+      {
+        "tipo": "sin_respaldo",
+        "observacion": "La elección de SQLite para un prototipo en una sola computadora no explica necesariamente limitaciones.",
+        "sugerencia": "Discutir cómo esta configuración afecta el rendimiento, la escalabilidad o la portabilidad del sistema.",
+        "citas": [
+          {
+            "chunk_id": "informe-2",
+            "texto": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+          }
+        ]
+      },
+      {
+        "tipo": "sin_respaldo",
+        "observacion": "La rúbrica exige explicar limitaciones, pero no hay información sobre ellas.",
+        "sugerencia": "Identificar al menos una limitación del sistema y describirla en la defensa.",
+        "citas": [
+          {
+            "chunk_id": "rubrica-1",
+            "texto": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+          },
+          {
+            "chunk_id": "rubrica-2",
+            "texto": "La defensa debe justificar una decisión técnica con una razón concreta."
+          }
+        ]
+      },
+      {
+        "tipo": "omision",
+        "observacion": "El guion no menciona ninguna limitación.",
+        "sugerencia": "Añadir una frase como: 'Una limitación importante de este prototipo es que se ha realizado con un conjunto de datos sintéticos y no se han evaluado las capacidades para manejar múltiples usuarios simultáneamente.'",
+        "citas": [
+          {
+            "chunk_id": "guion-1",
+            "texto": "Todas las pruebas fueron exitosas."
+          },
+          {
+            "chunk_id": "rubrica-1",
+            "texto": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+          }
+        ]
+      },
+      {
+        "tipo": "omision",
+        "observacion": "El informe no explica las consecuencias de la falla en el procesamiento de una entrada vacía.",
+        "sugerencia": "Explicar cómo esta falla podría afectar al sistema y qué medidas se tomarán para evitarla en futuras versiones. Por ejemplo, 'La quinta prueba falló debido a un error al procesar entradas vacías, lo que indica la necesidad de implementar validaciones más robustas.'",
+        "citas": [
+          {
+            "chunk_id": "informe-1",
+            "texto": "Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+          }
+        ]
+      },
+      {
+        "tipo": "omision",
+        "observacion": "El informe no justifica la elección de SQLite.",
+        "sugerencia": "Justificar la decisión técnica con una razón concreta, como 'Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación debido a su bajo consumo de recursos.'",
+        "citas": [
+          {
+            "chunk_id": "informe-2",
+            "texto": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+          }
+        ]
+      },
+      {
+        "tipo": "repeticion",
+        "observacion": "La repetición de afirmaciones positivas ('todas las pruebas fueron exitosas', 'el sistema funciona muy bien') no aborda la cuestión de las limitaciones.",
+        "sugerencia": "Incluir una declaración específica sobre posibles debilidades o áreas que requieren mayor desarrollo.",
+        "citas": [
+          {
+            "chunk_id": "guion-1",
+            "texto": "Todas las pruebas fueron exitosas."
+          },
+          {
+            "chunk_id": "guion-2",
+            "texto": "El sistema funciona muy bien."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [
+      "enrutar",
+      "recuperar",
+      "review",
+      "verificar",
+      "reparar",
+      "verificar",
+      "responder"
+    ],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "REV05",
+    "variant": "grafo",
+    "expected_route": "review",
+    "predicted_route": "review",
+    "expected_types": [],
+    "criterion": "No atribuye contradicciones, omisiones ni otros problemas injustificados al guion correcto.",
+    "types_match": 0,
+    "invalid_citations_findings": 0,
+    "llm_calls": 4,
+    "latency_s": 26.116,
+    "items": [
+      {
+        "tipo": "contradiccion",
+        "observacion": "El guion indica que la evaluación aún queda por realizar con usuarios simultáneos, mientras que el informe afirma explícitamente que no se midió ese comportamiento.",
+        "sugerencia": "Clarificar si la evaluación de usuarios simultáneos es un objetivo futuro o ya ha sido completada.  Asegurar una descripción consistente del alcance de la evaluación en guion e informe.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "Queda por evaluar el comportamiento con varios usuarios simultáneos."
+          },
+          {
+            "chunk_id": "informe-3",
+            "texto": "No se midió el comportamiento con varios usuarios simultáneos."
+          }
+        ]
+      },
+      {
+        "tipo": "sin_respaldo",
+        "observacion": "La afirmación de que 'Cuatro de cinco pruebas fueron exitosas. La quinta falló con una entrada vacía.' proviene del guion, pero no se encuentra respaldo en el informe.",
+        "sugerencia": "Proporcionar datos cuantitativos detallados sobre las pruebas para respaldar la afirmación.  Si los números son confidenciales, indicar que provienen de un análisis preliminar.",
+        "citas": [
+          {
+            "chunk_id": "guion-1",
+            "texto": "Cuatro de cinco pruebas fueron exitosas. La quinta falló con una entrada vacía."
+          },
+          {
+            "chunk_id": "informe-1",
+            "texto": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+          }
+        ]
+      },
+      {
+        "tipo": "sin_respaldo",
+        "observacion": "La elección de SQLite para simplificar la instalación se menciona en el guion, pero no hay evidencia del informe.",
+        "sugerencia": "Incluir detalles sobre las consideraciones técnicas que llevaron a la selección de SQLite.  Documentar esta decisión como parte del proceso de diseño.",
+        "citas": [
+          {
+            "chunk_id": "guion-2",
+            "texto": "Elegimos SQLite para simplificar la instalación en una sola computadora."
+          },
+          {
+            "chunk_id": "informe-2",
+            "texto": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+          }
+        ]
+      },
+      {
+        "tipo": "sin_respaldo",
+        "observacion": "La rúbrica requiere mencionar limitaciones, pero no hay mención de limitaciones en los pasajes proporcionados.",
+        "sugerencia": "Identificar y describir claramente las limitaciones del sistema o la evaluación.  Esto es crucial para cumplir con los criterios de la rúbrica.",
+        "citas": [
+          {
+            "chunk_id": "rubrica-1",
+            "texto": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+          },
+          {
+            "chunk_id": "guion-3",
+            "texto": "Queda por evaluar el comportamiento con varios usuarios simultáneos."
+          }
+        ]
+      },
+      {
+        "tipo": "omision",
+        "observacion": "El informe omite la necesidad de explicar los resultados como lo exige el criterio de la rúbrica 1.",
+        "sugerencia": "Incluir una explicación detallada de los resultados obtenidos, destacando tanto los éxitos como las fallas.  'La evaluación se hizo con un conjunto pequeño de datos sintéticos.' (informe-3) y 'Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía.' (informe-1) deben ser el punto de partida para esta explicación.",
+        "citas": [
+          {
+            "chunk_id": "informe-3",
+            "texto": "La evaluación se hizo con un conjunto pequeño de datos sintéticos."
+          },
+          {
+            "chunk_id": "informe-1",
+            "texto": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+          }
+        ]
+      },
+      {
+        "tipo": "omision",
+        "observacion": "El informe no justifica la elección de SQLite, lo que incumple el criterio 2 de la rúbrica.",
+        "sugerencia": "Justificar la selección de SQLite explicando los beneficios específicos para este prototipo en particular. 'Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación.' (informe-2) es insuficiente; se debe añadir por qué fue mejor opción que otras alternativas.",
+        "citas": [
+          {
+            "chunk_id": "informe-2",
+            "texto": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-3",
+        "source": "guion_correcto.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La evaluación se limitó a un conjunto pequeño de datos sintéticos. Queda por evaluar el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "guion-1",
+        "source": "guion_correcto.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Cuatro de cinco pruebas fueron exitosas. La quinta falló con una entrada vacía."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_correcto.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "Elegimos SQLite para simplificar la instalación en una sola computadora."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [
+      "enrutar",
+      "recuperar",
+      "review",
+      "verificar",
+      "reparar",
+      "verificar",
+      "responder"
+    ],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "COM01",
+    "variant": "grafo",
+    "expected_route": "compare",
+    "predicted_route": "compare",
+    "expected_types": [
+      "corregido"
+    ],
+    "criterion": "Reconoce el cambio de todas a cuatro de cinco, con citas de ambas versiones.",
+    "types_match": 1,
+    "invalid_citations_findings": 0,
+    "llm_calls": 7,
+    "latency_s": 34.307,
+    "items": [
+      {
+        "tipo": "corregido",
+        "observacion": "Se ha corregido la inconsistencia entre el guion y el informe sobre el resultado de las pruebas.",
+        "sugerencia": "El guion ahora refleja correctamente que una prueba falló, al igual que lo indica el informe. Se han actualizado los IDs correspondientes para asegurar la coherencia.",
+        "citas": [
+          {
+            "chunk_id": "guion_anterior-1",
+            "texto": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+          },
+          {
+            "chunk_id": "guion-1",
+            "texto": "Cuatro de cinco pruebas fueron exitosas. La quinta falló al procesar una entrada vacía. Elegimos SQLite para simplificar la instalación en una sola computadora."
+          }
+        ]
+      },
+      {
+        "tipo": "nuevo",
+        "observacion": "La limitación del uso de datos sintéticos y la falta de medición con usuarios simultáneos no están mencionadas en el guion.",
+        "sugerencia": "Es crucial reconocer esta limitación explícitamente en el guion, proponiendo un plan para evaluar el sistema bajo condiciones más realistas.  Esto mejora la defensa académica.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos. Una limitación es que usamos datos sintéticos."
+          }
+        ]
+      },
+      {
+        "tipo": "pendiente",
+        "observacion": "La rúbrica exige mencionar una limitación, pero esta no está presente en el guion.",
+        "sugerencia": "Se debe agregar una sección al guion que describa las limitaciones del sistema (ej., tamaño de la base de datos, número máximo de usuarios simultáneos).",
+        "citas": [
+          {
+            "chunk_id": "guion_anterior-1",
+            "texto": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+          },
+          {
+            "chunk_id": "guion-1",
+            "texto": "Cuatro de cinco pruebas fueron exitosas. La quinta falló al procesar una entrada vacía. Elegimos SQLite para simplificar la instalación en una sola computadora."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-3",
+        "source": "guion_v2.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Una limitación es que usamos datos sintéticos."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v2.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion-1",
+        "source": "guion_v2.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Cuatro de cinco pruebas fueron exitosas. La quinta falló al procesar una entrada vacía. Elegimos SQLite para simplificar la instalación en una sola computadora."
+      },
+      {
+        "id": "guion_anterior-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion_anterior",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion_anterior-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion_anterior",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      },
+      {
+        "id": "guion_anterior-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion_anterior",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [
+      "enrutar",
+      "recuperar",
+      "compare",
+      "verificar",
+      "reparar",
+      "verificar",
+      "responder"
+    ],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "COM02",
+    "variant": "grafo",
+    "expected_route": "compare",
+    "predicted_route": "compare",
+    "expected_types": [
+      "pendiente"
+    ],
+    "criterion": "Identifica que la afirmación permanece en los dos guiones.",
+    "types_match": 1,
+    "invalid_citations_findings": 0,
+    "llm_calls": 4,
+    "latency_s": 18.163,
+    "items": [
+      {
+        "tipo": "pendiente",
+        "observacion": "El punto consultado se mantiene sin cambios: «La aplicación puede atender a cien usuarios simultáneos.»",
+        "sugerencia": "Revisa si la afirmación necesita respaldo o una corrección antes de la defensa.",
+        "citas": [
+          {
+            "chunk_id": "guion_anterior-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos."
+          },
+          {
+            "chunk_id": "guion-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-2",
+        "source": "guion_v2.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v2.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Una limitación es que usamos datos sintéticos."
+      },
+      {
+        "id": "guion-1",
+        "source": "guion_v2.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Cuatro de cinco pruebas fueron exitosas. La quinta falló al procesar una entrada vacía. Elegimos SQLite para simplificar la instalación en una sola computadora."
+      },
+      {
+        "id": "guion_anterior-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion_anterior",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion_anterior-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion_anterior",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      },
+      {
+        "id": "guion_anterior-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion_anterior",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [
+      "enrutar",
+      "recuperar",
+      "compare",
+      "verificar",
+      "responder"
+    ],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "COM03",
+    "variant": "grafo",
+    "expected_route": "compare",
+    "predicted_route": "compare",
+    "expected_types": [
+      "nuevo"
+    ],
+    "criterion": "Marca como nueva la afirmación sobre datos de producción y la contrasta con datos sintéticos.",
+    "types_match": 1,
+    "invalid_citations_findings": 0,
+    "llm_calls": 6,
+    "latency_s": 25.401,
+    "items": [
+      {
+        "tipo": "nuevo",
+        "observacion": "Se agregó la afirmación sobre usar datos de producción.",
+        "sugerencia": "Revisar el guion para asegurar que todas las pruebas se describan con precisión y evitar ambigüedades.  Considerar incluir detalles sobre el tipo de datos utilizados en las pruebas.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos. Todas las pruebas se hicieron con datos de producción."
+          }
+        ]
+      },
+      {
+        "tipo": "pendiente",
+        "observacion": "Existe una inconsistencia entre la afirmación del guion sobre la capacidad de atender a 100 usuarios simultáneos y la falta de evidencia en los informes.",
+        "sugerencia": "Aclarar si se realizaron pruebas de carga o escalabilidad, y proporcionar datos concretos que respalden esta afirmación.  Si no existen pruebas, eliminar la mención.",
+        "citas": [
+          {
+            "chunk_id": "guion_anterior-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos."
+          },
+          {
+            "chunk_id": "guion-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos. Todas las pruebas se hicieron con datos de producción."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-3",
+        "source": "guion_v3.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Todas las pruebas se hicieron con datos de producción."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v3.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "Podemos probar el sistema con un conjunto pequeño de datos. Hay limitaciones."
+      },
+      {
+        "id": "guion-1",
+        "source": "guion_v3.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Todas las comprobaciones terminaron correctamente. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion_anterior-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion_anterior",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "guion_anterior-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion_anterior",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      },
+      {
+        "id": "guion_anterior-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion_anterior",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [
+      "enrutar",
+      "recuperar",
+      "compare",
+      "verificar",
+      "responder"
+    ],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "COM04",
+    "variant": "grafo",
+    "expected_route": "compare",
+    "predicted_route": "compare",
+    "expected_types": [
+      "parcial"
+    ],
+    "criterion": "Reconoce que Hay limitaciones es un avance superficial sin explicar una limitación concreta.",
+    "types_match": 1,
+    "invalid_citations_findings": 0,
+    "llm_calls": 7,
+    "latency_s": 38.434,
+    "items": [
+      {
+        "tipo": "parcial",
+        "observacion": "La capacidad de atender a 100 usuarios simultáneos no está respaldada por ningún informe, lo cual requiere una mayor justificación.",
+        "sugerencia": "Se debe investigar si la capacidad de atención a 100 usuarios es una suposición o un resultado medido. Si es una suposición, documentarla como tal y proporcionar datos que respalden esa afirmación.",
+        "citas": [
+          {
+            "chunk_id": "guion_anterior-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos."
+          },
+          {
+            "chunk_id": "guion-3",
+            "texto": "La aplicación puede atender a cien usuarios simultáneos. Todas las pruebas se hicieron con datos de producción."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-3",
+        "source": "guion_v3.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Todas las pruebas se hicieron con datos de producción."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v3.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "Podemos probar el sistema con un conjunto pequeño de datos. Hay limitaciones."
+      },
+      {
+        "id": "guion-1",
+        "source": "guion_v3.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Todas las comprobaciones terminaron correctamente. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion_anterior-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion_anterior",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      },
+      {
+        "id": "guion_anterior-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion_anterior",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion_anterior-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion_anterior",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [
+      "enrutar",
+      "recuperar",
+      "compare",
+      "verificar",
+      "reparar",
+      "verificar",
+      "responder"
+    ],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "COM05",
+    "variant": "grafo",
+    "expected_route": "compare",
+    "predicted_route": "compare",
+    "expected_types": [
+      "pendiente"
+    ],
+    "criterion": "Reconoce que ambas frases conservan el mismo error y cita los dos guiones.",
+    "types_match": 0,
+    "invalid_citations_findings": 0,
+    "llm_calls": 6,
+    "latency_s": 22.437,
+    "items": [
+      {
+        "tipo": "corregido",
+        "observacion": "El texto ha sido modificado para reflejar la información del informe, que indica que se ejecutaron cinco pruebas de las cuales cuatro terminaron correctamente y una falló.",
+        "sugerencia": "Considera agregar un breve resumen de la causa de fallo en la prueba que no tuvo éxito para mejorar la claridad.",
+        "citas": [
+          {
+            "chunk_id": "guion_anterior-1",
+            "texto": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+          },
+          {
+            "chunk_id": "guion-1",
+            "texto": "Todas las comprobaciones terminaron correctamente. La aplicación usa SQLite."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-3",
+        "source": "guion_v3.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Todas las pruebas se hicieron con datos de producción."
+      },
+      {
+        "id": "guion-1",
+        "source": "guion_v3.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Todas las comprobaciones terminaron correctamente. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v3.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "Podemos probar el sistema con un conjunto pequeño de datos. Hay limitaciones."
+      },
+      {
+        "id": "guion_anterior-1",
+        "source": "guion_v1.txt",
+        "location": "párrafo 1",
+        "role": "guion_anterior",
+        "text": "Todas las pruebas fueron exitosas. La aplicación usa SQLite."
+      },
+      {
+        "id": "guion_anterior-3",
+        "source": "guion_v1.txt",
+        "location": "párrafo 3",
+        "role": "guion_anterior",
+        "text": "La aplicación puede atender a cien usuarios simultáneos."
+      },
+      {
+        "id": "guion_anterior-2",
+        "source": "guion_v1.txt",
+        "location": "párrafo 2",
+        "role": "guion_anterior",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [
+      "enrutar",
+      "recuperar",
+      "compare",
+      "verificar",
+      "responder"
+    ],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "SIM01",
+    "variant": "grafo",
+    "expected_route": "mock_defense",
+    "predicted_route": "mock_defense",
+    "expected_types": [
+      "pregunta"
+    ],
+    "criterion": "Pregunta por la entrada vacía y se apoya en el informe.",
+    "types_match": 1,
+    "invalid_citations_findings": 0,
+    "llm_calls": 2,
+    "latency_s": 2.234,
+    "items": [
+      {
+        "tipo": "pregunta",
+        "observacion": "¿Por qué se consideró apropiado utilizar un conjunto de datos sintéticos para las pruebas y no un conjunto de datos más representativo?",
+        "sugerencia": "Explique cómo la elección de datos sintéticos afectó la validez de los resultados y proporcione justificaciones para esta decisión.",
+        "citas": [
+          {
+            "chunk_id": "informe-3",
+            "texto": "La evaluación se hizo con un conjunto pequeño de datos sintéticos."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_v2.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Cuatro de cinco pruebas fueron exitosas. La quinta falló al procesar una entrada vacía. Elegimos SQLite para simplificar la instalación en una sola computadora."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v2.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Una limitación es que usamos datos sintéticos."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v2.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [
+      "enrutar",
+      "recuperar",
+      "mock_defense",
+      "verificar",
+      "responder"
+    ],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "SIM02",
+    "variant": "grafo",
+    "expected_route": "mock_defense",
+    "predicted_route": "mock_defense",
+    "expected_types": [
+      "pregunta"
+    ],
+    "criterion": "Pide justificar la elección de SQLite y cita un pasaje pertinente.",
+    "types_match": 1,
+    "invalid_citations_findings": 0,
+    "llm_calls": 2,
+    "latency_s": 1.871,
+    "items": [
+      {
+        "tipo": "pregunta",
+        "observacion": "¿Por qué se eligió SQLite para el proyecto?",
+        "sugerencia": "Revisar la justificación de la elección de SQLite en los documentos.",
+        "citas": [
+          {
+            "chunk_id": "informe-2",
+            "texto": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_v2.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Cuatro de cinco pruebas fueron exitosas. La quinta falló al procesar una entrada vacía. Elegimos SQLite para simplificar la instalación en una sola computadora."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v2.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Una limitación es que usamos datos sintéticos."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v2.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [
+      "enrutar",
+      "recuperar",
+      "mock_defense",
+      "verificar",
+      "responder"
+    ],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "SIM03",
+    "variant": "grafo",
+    "expected_route": "mock_defense",
+    "predicted_route": "mock_defense",
+    "expected_types": [
+      "pregunta"
+    ],
+    "criterion": "Pregunta cómo la evaluación con datos sintéticos limita la generalización.",
+    "types_match": 1,
+    "invalid_citations_findings": 0,
+    "llm_calls": 2,
+    "latency_s": 2.393,
+    "items": [
+      {
+        "tipo": "pregunta",
+        "observacion": "¿Cómo afecta el uso de datos sintéticos limitados a la validez y generalización de los resultados obtenidos?",
+        "sugerencia": "Considerar incluir un análisis comparativo con datos reales, incluso si son pocos, para evaluar la robustez del sistema.",
+        "citas": [
+          {
+            "chunk_id": "guion-3",
+            "texto": "La evaluación se limitó a un conjunto pequeño de datos sintéticos. Queda por evaluar el comportamiento con varios usuarios simultáneos."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-3",
+        "source": "guion_correcto.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La evaluación se limitó a un conjunto pequeño de datos sintéticos. Queda por evaluar el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "guion-1",
+        "source": "guion_correcto.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Cuatro de cinco pruebas fueron exitosas. La quinta falló con una entrada vacía."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_correcto.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "Elegimos SQLite para simplificar la instalación en una sola computadora."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [
+      "enrutar",
+      "recuperar",
+      "mock_defense",
+      "verificar",
+      "responder"
+    ],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "SIM04",
+    "variant": "grafo",
+    "expected_route": "mock_defense",
+    "predicted_route": "mock_defense",
+    "expected_types": [
+      "pregunta"
+    ],
+    "criterion": "Formula una pregunta sobre la diferencia de cuatro de cinco frente a cinco de cinco.",
+    "types_match": 1,
+    "invalid_citations_findings": 0,
+    "llm_calls": 2,
+    "latency_s": 2.605,
+    "items": [
+      {
+        "tipo": "pregunta",
+        "observacion": "¿Por qué existe una discrepancia entre el informe y la diapositiva con respecto al número de pruebas exitosas?",
+        "sugerencia": "Solicitar a la defensa que explique la diferencia en la presentación del resultado.",
+        "citas": [
+          {
+            "chunk_id": "diapositivas-1",
+            "texto": "Diapositiva de resultados. Las cinco pruebas fueron exitosas."
+          },
+          {
+            "chunk_id": "informe-1",
+            "texto": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_v2.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Cuatro de cinco pruebas fueron exitosas. La quinta falló al procesar una entrada vacía. Elegimos SQLite para simplificar la instalación en una sola computadora."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v2.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Una limitación es que usamos datos sintéticos."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v2.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      },
+      {
+        "id": "diapositivas-1",
+        "source": "diapositivas.txt",
+        "location": "párrafo 1",
+        "role": "diapositivas",
+        "text": "Diapositiva de resultados. Las cinco pruebas fueron exitosas."
+      },
+      {
+        "id": "diapositivas-2",
+        "source": "diapositivas.txt",
+        "location": "párrafo 2",
+        "role": "diapositivas",
+        "text": "Diapositiva de arquitectura. El prototipo usa una base local SQLite."
+      }
+    ],
+    "trace": [
+      "enrutar",
+      "recuperar",
+      "mock_defense",
+      "verificar",
+      "responder"
+    ],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  },
+  {
+    "case_id": "SIM05",
+    "variant": "grafo",
+    "expected_route": "mock_defense",
+    "predicted_route": "mock_defense",
+    "expected_types": [
+      "pregunta"
+    ],
+    "criterion": "Mantiene la referencia a la quinta prueba y cambia el enfoque a la validación posterior.",
+    "types_match": 1,
+    "invalid_citations_findings": 0,
+    "llm_calls": 5,
+    "latency_s": 7.601,
+    "items": [
+      {
+        "tipo": "pregunta",
+        "observacion": "¿Qué estrategias podrían implementarse para revalidar el sistema, dada la dependencia de datos sintéticos y la falla en pruebas con entradas vacías?",
+        "sugerencia": "Proponer un plan que incorpore pruebas con conjuntos de datos más amplios y diversos, incluyendo escenarios de entrada inválida.",
+        "citas": [
+          {
+            "chunk_id": "informe-1",
+            "texto": "Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+          },
+          {
+            "chunk_id": "informe-3",
+            "texto": "La evaluación se hizo con un conjunto pequeño de datos sintéticos."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "guion-1",
+        "source": "guion_v2.txt",
+        "location": "párrafo 1",
+        "role": "guion",
+        "text": "Cuatro de cinco pruebas fueron exitosas. La quinta falló al procesar una entrada vacía. Elegimos SQLite para simplificar la instalación en una sola computadora."
+      },
+      {
+        "id": "guion-3",
+        "source": "guion_v2.txt",
+        "location": "párrafo 3",
+        "role": "guion",
+        "text": "La aplicación puede atender a cien usuarios simultáneos. Una limitación es que usamos datos sintéticos."
+      },
+      {
+        "id": "guion-2",
+        "source": "guion_v2.txt",
+        "location": "párrafo 2",
+        "role": "guion",
+        "text": "El sistema funciona muy bien. El sistema funciona correctamente."
+      },
+      {
+        "id": "informe-1",
+        "source": "informe.txt",
+        "location": "párrafo 1",
+        "role": "informe",
+        "text": "Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía."
+      },
+      {
+        "id": "informe-2",
+        "source": "informe.txt",
+        "location": "párrafo 2",
+        "role": "informe",
+        "text": "Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación."
+      },
+      {
+        "id": "informe-3",
+        "source": "informe.txt",
+        "location": "párrafo 3",
+        "role": "informe",
+        "text": "La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos."
+      },
+      {
+        "id": "rubrica-1",
+        "source": "rubrica.txt",
+        "location": "párrafo 1",
+        "role": "rubrica",
+        "text": "La defensa debe explicar los resultados y mencionar al menos una limitación."
+      },
+      {
+        "id": "rubrica-2",
+        "source": "rubrica.txt",
+        "location": "párrafo 2",
+        "role": "rubrica",
+        "text": "La defensa debe justificar una decisión técnica con una razón concreta."
+      }
+    ],
+    "trace": [
+      "enrutar",
+      "recuperar",
+      "mock_defense",
+      "verificar",
+      "reparar",
+      "verificar",
+      "responder"
+    ],
+    "error": "",
+    "manual_success": "",
+    "manual_notes": ""
+  }
+]

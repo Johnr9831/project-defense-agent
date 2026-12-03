@@ -1,0 +1,5 @@
+Cuatro de cinco pruebas fueron exitosas. La quinta falló al procesar una entrada vacía. Elegimos SQLite para simplificar la instalación en una sola computadora.
+
+El sistema funciona muy bien. El sistema funciona correctamente.
+
+La aplicación puede atender a cien usuarios simultáneos. Una limitación es que usamos datos sintéticos.

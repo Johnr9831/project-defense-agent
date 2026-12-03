@@ -1,0 +1,5 @@
+Se ejecutaron cinco pruebas. Cuatro fueron exitosas. La quinta falló al procesar una entrada vacía.
+
+Se eligió SQLite para ejecutar el prototipo en una sola computadora y simplificar la instalación.
+
+La evaluación se hizo con un conjunto pequeño de datos sintéticos. No se midió el comportamiento con varios usuarios simultáneos.
